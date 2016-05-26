@@ -7,8 +7,10 @@ in the database.
 
 # Authorization Model
 2 parts has to be in place in order for a module to be usable
+
 1. The code has to be there
-1. It has to be defined in the database
+
+2. It has to be defined in the database
 
 Ad 1. 
 Base modules such as a user, group, event, location module have been provided by the system but they can be replaced in the administration ui, by specifying the location of the replacement module.
